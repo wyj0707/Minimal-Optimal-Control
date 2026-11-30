@@ -96,8 +96,6 @@ OptimalControl/
 │   ├── HamiltonCanonicalEquations.lean  # Auxiliary gradient/derivative identities
 │   ├── MinimalOptimalControl.lean       # Main optimal control framework
 │   └── Applications.lean                # Minimum jerk trajectory planning
-└── checks/
-    └── AxiomAudit.lean                  # Reproducible principal-theorem audit
 ```
 
 ### 3.1. `ThreePasteFin.lean`
